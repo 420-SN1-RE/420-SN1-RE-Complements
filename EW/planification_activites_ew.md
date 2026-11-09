@@ -90,7 +90,7 @@
 |                               |                               | Sections 6.1 à 6.5 inclusivement   |
 |                               |                               | Sections 7.1 à 7.2 inclusivement   |
 |                               |                               | Sections 8.1 à 8.3 inclusivement   |
-|                               |                               | Sections 9.1 à 9.4 inclusivement   |
+|                               |                               | Sections 9.1 à 9.3 et 9.5          |
 |                               |                               | Sections 12.1 à 12.3 inclusivement |
 
 ## Semaine 12
