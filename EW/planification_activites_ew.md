@@ -114,7 +114,7 @@ Examen formatif en classe
 
 ## Semaine 15
 
-Examen final dans la période d'examens communs.
+L'examen final est dans la période d'examens communs.
 
 Il n'y a pas de cours. Je serai toutefois disponible pour des questions pendant les périodes de cours.
 Vous pouvez vous présenter aux séances que vous voulez. La priorité est toutefois donnée aux étudiants qui
@@ -129,7 +129,14 @@ sont dans leur période normale de cours.
 
 ## Examen final
 
-La date et les locaux pour l'examen final seront déterminés par le Collège ultérieurement.
+L'examen final aura lieu le 22 décembre 2026 à 8h00 aux locaux suivants:
+
+| Groupe | Local     |
+|:------------------:|
+| gr-001 | Y-248-S01 |
+| gr-002 | Y-248-S02 |
+| gr-003 | Y-248-S03 |
+| gr-004 | Y-248-S04 |
 
 L'examen final est un examen écrit. Il ne contiendra que des questions de code.
 
@@ -148,5 +155,6 @@ Voici les sections du livre qui sont susceptibles d'être pertinentes pour l'exa
 | Sections 9.1 à 9.5 inclusivement |
 | Sections 10.1 à 10.5 inclusivement |
 | Sections 12.1 à 12.3 inclusivement |
-L'aide-mémoire disponible sur Lea sera distribué à l'examen.
+
+L'aide-mémoire pour l'intra-1 ainsi que l'ajout pour le final seront distribués à l'examen. Ils sont disponibles sur Lea.
 
