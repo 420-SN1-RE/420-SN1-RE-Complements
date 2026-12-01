@@ -132,7 +132,7 @@ sont dans leur période normale de cours.
 L'examen final aura lieu le 22 décembre 2026 à 8h00 aux locaux suivants:
 
 | Groupe | Local     |
-|:------------------:|
+|:------:|:---------:|
 | gr-001 | Y-248-S01 |
 | gr-002 | Y-248-S02 |
 | gr-003 | Y-248-S03 |
