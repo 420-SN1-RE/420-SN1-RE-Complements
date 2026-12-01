@@ -125,7 +125,7 @@ sont dans leur période normale de cours.
 | Mercredi le 9 décembre de 8h00 à 11h00     | H-008 |
 | Mercredi le 9 décembre de 12h00 à 15h00    | H-015 |
 | Vendredi le 11 décembre de 8h00 à 11h00    | H-008 |
-| Lundi le 14 décembre de 8h00 à 11h00       | H-015 |
+| Lundi le 14 décembre de 8h00 à 11h00       | H-008 |
 
 ## Examen final
 
